@@ -15,7 +15,7 @@ Transport desirability, a relatively new concept, is a calculated score of trans
 Both the client-side and the admin-side of the application are accessible through the web. For a better experience, it is suggested that Google Chrome should be used to access the application.
 
 ## Choosing a City
-// image
+![](https://github.com/hkittylover/Files/blob/master/photos/image11.png?raw=true)
 On the homepage, a list of cities available for a user will be displayed. Click on the preferred city to view the map. Only published cities are visible to the user.
 
 ## Exploring Plexus
